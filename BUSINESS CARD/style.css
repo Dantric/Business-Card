@@ -1,0 +1,29 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.img-profile {
+    width: 200px;
+}
+
+.card {
+    padding: 20px;
+    border-width: 5px;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    background-color: #00b3ff;
+    color: aliceblue;
+    border-bottom: 7px solid purple;
+    border-radius: 10px;
+}
+
+.profile {
+    border: 1px dotted #00b3ff;
+}
+
+article {
+    text-align: center;
+}
