@@ -1,1 +1,1 @@
-This is the card all about mt professional right-now while learning as a developer
+This is the card all about my professional right-now while learning as a developer
